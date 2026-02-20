@@ -1,7 +1,12 @@
 self.__BUILD_MANIFEST = {
   "__rewrites": {
     "afterFiles": [],
-    "beforeFiles": [],
+    "beforeFiles": [
+      {
+        "source": "/orb-bar-website//_next/:path+",
+        "destination": "/orb-bar-website/_next/:path+"
+      }
+    ],
     "fallback": []
   },
   "sortedPages": [
